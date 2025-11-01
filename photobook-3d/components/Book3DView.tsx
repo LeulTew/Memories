@@ -131,10 +131,10 @@ function Book3DModel({
         <primitive object={new THREE.MeshStandardMaterial({ color: pageColor, roughness: 0.8, metalness: 0.05 })} />
       </mesh>
 
-      {/* Title on front cover */}
+      {/* Title on back cover (facing viewer) */}
       <Text
-        position={[bookDepth / 2 + 0.06, 0.8, 0]}
-        rotation={[0, Math.PI / 2, 0]}
+        position={[-bookDepth / 2 - 0.06, 0.8, 0]}
+        rotation={[0, -Math.PI / 2, 0]}
         fontSize={0.5}
         fontWeight={700}
         color="#FFFFFF"
@@ -144,10 +144,10 @@ function Book3DModel({
         Memories
       </Text>
 
-      {/* Subtitle on front cover */}
+      {/* Subtitle on back cover (facing viewer) */}
       <Text
-        position={[bookDepth / 2 + 0.06, 0.2, 0]}
-        rotation={[0, Math.PI / 2, 0]}
+        position={[-bookDepth / 2 - 0.06, 0.2, 0]}
+        rotation={[0, -Math.PI / 2, 0]}
         fontSize={0.2}
         fontWeight={400}
         color="#FFFFFF"
@@ -157,8 +157,8 @@ function Book3DModel({
         A Photo Journey
       </Text>
 
-      {/* Decorative line on cover */}
-      <mesh position={[bookDepth / 2 + 0.05, -0.4, 0]} rotation={[0, Math.PI / 2, 0]}>
+      {/* Decorative line on back cover */}
+      <mesh position={[-bookDepth / 2 - 0.05, -0.4, 0]} rotation={[0, -Math.PI / 2, 0]}>
         <planeGeometry args={[1.2, 0.015]} />
         <primitive object={new THREE.MeshBasicMaterial({ color: '#FFFFFF', transparent: true, opacity: 0.6 })} />
       </mesh>

@@ -2,10 +2,10 @@
 
 /* Light Mode Variables (Default) */
 :root {
-  /* Background - Clean with subtle red-orange warmth */
-  --bg-base: #FEFEFE;
+  /* Background - Clean with subtle warm tint */
+  --bg-base: #FAFAFA;
   --bg-surface: #FFFFFF;
-  --bg-gradient-depth: linear-gradient(135deg, #FEFEFE 0%, #FDF8F7 100%);
+  --bg-gradient-depth: linear-gradient(180deg, #FAFAFA 0%, #FFEDE7 100%);
   
   /* Text */
   --text-primary: #2D2D2D;
@@ -34,10 +34,10 @@
 /* Dark Mode Variables - Class Based */
 :root.dark,
 html.dark {
-  /* Background - Dark with subtle red-orange warmth */
-  --bg-base: #1F1F1F;
-  --bg-surface: #2A2A2A;
-  --bg-gradient-depth: linear-gradient(135deg, #1F1F1F 0%, #2A2422 100%);
+  /* Background - Clean dark with gentle warmth */
+  --bg-base: #0B0B0B;
+  --bg-surface: #181313;
+  --bg-gradient-depth: linear-gradient(180deg, #0B0B0B 0%, #1F1815 100%);
   
   /* Text */
   --text-primary: #F5F5F5;
@@ -56,10 +56,10 @@ html.dark {
 /* Dark Mode Variables - Media Query (fallback) */
 @media (prefers-color-scheme: dark) {
   :root:not(.light) {
-    /* Background - Dark with subtle red-orange warmth */
-    --bg-base: #1F1F1F;
-    --bg-surface: #2A2A2A;
-    --bg-gradient-depth: linear-gradient(135deg, #1F1F1F 0%, #2A2422 100%);
+    /* Background - Clean dark with gentle warmth */
+    --bg-base: #0B0B0B;
+    --bg-surface: #181313;
+    --bg-gradient-depth: linear-gradient(180deg, #0B0B0B 0%, #1F1815 100%);
     
     /* Text */
     --text-primary: #F5F5F5;

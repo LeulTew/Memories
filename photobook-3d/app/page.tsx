@@ -220,6 +220,7 @@ function PhotoBookApp() {
                 images={images}
                 theme={theme}
                 onClose={handleCloseBook}
+                onToggleTheme={toggleTheme}
               />
             </motion.div>
           )}

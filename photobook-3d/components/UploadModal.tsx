@@ -3,7 +3,7 @@
 import { useState, useCallback } from 'react'
 import { X, Upload, FileImage, AlertCircle, CheckCircle, Loader2 } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { SUPABASE_FUNCTIONS } from '@/lib/supabase'
+import { SUPABASE_FUNCTIONS, SUPABASE_HEADERS } from '@/lib/supabase'
 import type { UploadResult } from '@/types'
 
 interface UploadModalProps {
@@ -98,12 +98,17 @@ export default function UploadModal({ isOpen, onClose, onUploadComplete }: Uploa
         throw new Error('Upload functionality requires Supabase configuration. Please check your environment settings.')
       }
 
+      const functionHeaders = {
+        'Content-Type': 'application/json',
+        ...(SUPABASE_HEADERS ?? {}),
+      }
+
       // Step 1: Create album
       setUploadProgress({ stage: 'Creating album...', current: 0, total: files.length })
       
       const albumResponse = await fetch(SUPABASE_FUNCTIONS.createAlbum, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: functionHeaders,
       })
 
       if (!albumResponse.ok) {
@@ -148,7 +153,7 @@ export default function UploadModal({ isOpen, onClose, onUploadComplete }: Uploa
       
       const uploadResponse = await fetch(SUPABASE_FUNCTIONS.uploadImages, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: functionHeaders,
         body: JSON.stringify({
           images: imagesData,
           albumId,

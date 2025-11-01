@@ -1,0 +1,208 @@
+# =====================================
+# Next.js + Supabase + TypeScript Project
+# =====================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+**/coverage/
+
+# Next.js build outputs
+.next/
+**/.next/
+out/
+**/out/
+build/
+**/build/
+.next-build/
+**/.next-build/
+
+# Supabase (local dev + generated)
+# -------------------------------------
+# Supabase CLI metadata & generated files
+.supabase/
+**/.supabase/
+
+# Supabase local database
+supabase/.temp/
+**/supabase/.temp/
+supabase/migrations/.snapshots/
+**/supabase/migrations/.snapshots/
+
+# Supabase seed dumps or exports
+supabase/seed.sql
+**/supabase/seed.sql
+supabase/backup.sql
+**/supabase/backup.sql
+
+# Supabase functions (build outputs)
+supabase/functions/*/dist/
+**/supabase/functions/*/dist/
+supabase/functions/*/node_modules/
+**/supabase/functions/*/node_modules/
+
+# Supabase environment + secrets
+supabase/.env
+supabase/.env.local
+supabase/config.toml
+**/supabase/config.toml
+
+# Docker & database artifacts
+docker-compose.override.yml
+**/docker-compose.override.yml
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+**/*.db
+**/*.db-journal
+**/*.sqlite
+**/*.sqlite3
+
+# Misc system / editor files
+.DS_Store
+Thumbs.db
+*.pem
+*.log
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Vercel
+.vercel/
+**/.vercel/
+
+# TypeScript
+*.tsbuildinfo
+**/*.tsbuildinfo
+next-env.d.ts
+**/next-env.d.ts
+
+# pnpm
+pnpm-lock.yaml
+**/pnpm-lock.yaml
+.pnpm-store/
+**/.pnpm-store/
+
+# Yarn
+yarn.lock
+**/yarn.lock
+
+# npm
+package-lock.json
+**/package-lock.json
+
+# IDE and editor configs
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# Mac / system files
+Icon?
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Logs / temp folders
+logs/
+**/logs/
+tmp/
+**/tmp/
+temp/
+**/temp/
+
+# Storybook / Documentation builds
+storybook-static/
+**/storybook-static/
+
+# TurboRepo / monorepo cache
+.turbo/
+**/.turbo/
+
+# Cache directories
+.cache/
+**/.cache/
+.next/cache/
+**/.next/cache/
+
+# Output of build tools (like tsc, vite, etc.)
+dist/
+**/dist/
+lib/
+**/lib/
+out-tsc/
+**/out-tsc/
+
+# ESLint / style / lint caches
+.eslintcache
+.stylelintcache
+.prettier-cache
+
+# Coverage & test artifacts
+*.lcov
+**/*.lcov
+.nyc_output/
+**/.nyc_output/
+
+# -------------------------------------
+# Supabase edge function logs / temp
+supabase/functions/*/.vercel/
+supabase/functions/*/.next/
+supabase/functions/*/.cache/
+**/supabase/functions/*/.cache/
+
+# Supabase CLI logs
+supabase/.logs/
+**/supabase/.logs/
+supabase/.history/
+**/supabase/.history/
+supabase/.config/
+**/supabase/.config/
+
+# -------------------------------------
+# Docker and local containers
+.docker/
+**/.docker/
+Dockerfile.local
+**/Dockerfile.local
+docker-compose*.yml
+**/docker-compose*.yml
+
+# -------------------------------------
+# Misc project cache
+.npm/
+**/.npm/
+.parcel-cache/
+**/.parcel-cache/
+vite.config.ts.timestamp-*
+**/vite.config.ts.timestamp-*
+
+# -------------------------------------
+# End of .gitignore
+# =====================================

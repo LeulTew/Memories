@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head><title>Generate Demo Images</title></head>
+<body>
+<canvas id="canvas" width="400" height="300"></canvas>
+<script>
+const canvas = document.getElementById('canvas');
+const ctx = canvas.getContext('2d');
+
+function createImage(num) {
+  // Clear canvas
+  ctx.clearRect(0, 0, 400, 300);
+  
+  // Gradient background
+  const gradient = ctx.createLinearGradient(0, 0, 400, 300);
+  gradient.addColorStop(0, '#FFB5A0');
+  gradient.addColorStop(1, '#FF6B4A');
+  ctx.fillStyle = gradient;
+  ctx.fillRect(0, 0, 400, 300);
+  
+  // Add number
+  ctx.fillStyle = 'white';
+  ctx.font = 'bold 48px Arial';
+  ctx.textAlign = 'center';
+  ctx.fillText('Photo ' + num, 200, 150);
+  
+  // Add romantic elements
+  ctx.fillStyle = 'rgba(255,255,255,0.3)';
+  ctx.font = '20px serif';
+  ctx.fillText('♥ Memory ' + num + ' ♥', 200, 200);
+  
+  return canvas.toDataURL('image/jpeg', 0.8);
+}
+
+// Create and download 5 demo images
+for(let i = 1; i <= 5; i++) {
+  const dataUrl = createImage(i);
+  const link = document.createElement('a');
+  link.download = 'photo_0' + i + '.jpg';
+  link.href = dataUrl;
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}
+</script>
+</body>
+</html>
